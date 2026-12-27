@@ -3,4 +3,4 @@
 ## Scratch
 
 ### Lesson 4
-[sprite cactus](https://disk.yandex.ru/i/65OQLJUsWdNW4w)
+[sprite cactus](https://drive.google.com/file/d/1Pd4k_ZHxR0YOzMOlbNPxYIaKx6YyD2pJ/view?usp=sharing)
